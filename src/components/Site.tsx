@@ -12,7 +12,7 @@ export function Site({ width, height, introOpened }: { width: number; height: nu
   const remainingScreens = SCREENS.slice(2);
 
   return (
-    <main className="paper relative min-h-screen w-full overflow-x-hidden pb-[40px]">
+    <main className="paper relative min-h-screen w-full overflow-x-hidden pb-[18px]">
       <div className="pointer-events-none absolute left-0 top-0 origin-top-left scale-[.7]">
         <Torn x={-30} y={-28} w={104} h={84} r={-11} fill="#eadcfb" grid="#b79cf0" seed={61} amp={3} />
       </div>
@@ -99,7 +99,7 @@ export function Site({ width, height, introOpened }: { width: number; height: nu
         );
       })}
 
-      <footer className="mt-[28px] flex justify-center px-4">
+      <footer className="mt-[16px] flex justify-center px-4">
         <a
           href="https://patrikastudio.com/"
           target="_blank"
