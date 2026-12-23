@@ -1,0 +1,43 @@
+/* woff2 only (every modern browser) — keeps the single-file build small. */
+@font-face {
+  font-family: "Protest Strike";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../node_modules/@fontsource/protest-strike/files/protest-strike-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Protest Riot";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../node_modules/@fontsource/protest-riot/files/protest-riot-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Kalam";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../node_modules/@fontsource/kalam/files/kalam-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Kalam";
+  font-weight: 700;
+  font-display: swap;
+  src: url("../node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Poppins";
+  font-weight: 500;
+  font-display: swap;
+  src: url("../node_modules/@fontsource/poppins/files/poppins-latin-500-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Poppins";
+  font-weight: 600;
+  font-display: swap;
+  src: url("../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Poppins";
+  font-weight: 700;
+  font-display: swap;
+  src: url("../node_modules/@fontsource/poppins/files/poppins-latin-700-normal.woff2") format("woff2");
+}

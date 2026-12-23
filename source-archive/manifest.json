@@ -1,0 +1,182 @@
+{
+  "assets": [
+    {
+      "originalPath": "source-archive/originals/bed.webp",
+      "activePath": "src/assets/bed.webp",
+      "bytes": 11864,
+      "sha256": "f6e934814ed8286a9de1305287095cd7566e474f7b00836af4b34536c537c50d",
+      "stage": "hero",
+      "role": "Hero polaroid bed photo",
+      "optimization": "kept_original_byte_for_byte",
+      "dimensions": "360x360",
+      "format": "WEBP",
+      "alpha": false
+    },
+    {
+      "originalPath": "source-archive/originals/cake-photo.webp",
+      "activePath": "src/assets/cake-photo.webp",
+      "bytes": 15578,
+      "sha256": "88e2f83022282b4f81c5cf6843cca16c025ba54940117a776201394b0534e396",
+      "stage": "details",
+      "role": "Details square cake photo",
+      "optimization": "kept_original_byte_for_byte",
+      "dimensions": "400x400",
+      "format": "WEBP",
+      "alpha": false
+    },
+    {
+      "originalPath": "source-archive/originals/cake.webp",
+      "activePath": "src/assets/cake.webp",
+      "bytes": 43854,
+      "sha256": "9a87f955d55f5fbae6e47d37db258bd984f9e70472f58c0c3cf858f423302b98",
+      "stage": "opening",
+      "role": "Intro cake with tap-to-blow candles (134x146 base)",
+      "optimization": "kept_original_byte_for_byte",
+      "dimensions": "403x440",
+      "format": "WEBP",
+      "alpha": true
+    },
+    {
+      "originalPath": "source-archive/originals/camera.webp",
+      "activePath": "src/assets/camera.webp",
+      "bytes": 15788,
+      "sha256": "320962fc4d2248372b0ec0eadb15f893ebe45a0a93fd0b0b96db09830d4772e8",
+      "stage": "opening",
+      "role": "Intro vintage camera with shutter click & flash (80x57 base)",
+      "optimization": "kept_original_byte_for_byte",
+      "dimensions": "260x184",
+      "format": "WEBP",
+      "alpha": true
+    },
+    {
+      "originalPath": "source-archive/originals/disco.webp",
+      "activePath": "src/assets/disco.webp",
+      "bytes": 31284,
+      "sha256": "9d59e5901f3f94bc9e71b7075c77eb5371e8aa45705021d5e80e444c01692b1b",
+      "stage": "opening",
+      "role": "Intro hanging disco ball (74x81 base)",
+      "optimization": "kept_original_byte_for_byte",
+      "dimensions": "291x320",
+      "format": "WEBP",
+      "alpha": true
+    },
+    {
+      "originalPath": "source-archive/originals/gift-orange.webp",
+      "activePath": "src/assets/gift-orange.webp",
+      "bytes": 14420,
+      "sha256": "c949c88386173935a4e5071e4dce11936c28486e796e59d118883fdadfb6aa29",
+      "stage": "fun",
+      "role": "Fun zone orange gift prize",
+      "optimization": "kept_original_byte_for_byte",
+      "dimensions": "240x236",
+      "format": "WEBP",
+      "alpha": true
+    },
+    {
+      "originalPath": "source-archive/originals/gift-pink.webp",
+      "activePath": "src/assets/gift-pink.webp",
+      "bytes": 13726,
+      "sha256": "12e9e458890d96fa727ddc0a61455b54e12e4917b9b04c64a739424db100a8f3",
+      "stage": "fun",
+      "role": "Fun zone pink gift prize",
+      "optimization": "kept_original_byte_for_byte",
+      "dimensions": "240x236",
+      "format": "WEBP",
+      "alpha": true
+    },
+    {
+      "originalPath": "source-archive/originals/gift-purple.webp",
+      "activePath": "src/assets/gift-purple.webp",
+      "bytes": 12528,
+      "sha256": "5106e8679b105b9c44fd73a4ef1edee54431770027be292e35572f803a78b525",
+      "stage": "fun",
+      "role": "Fun zone purple gift prize",
+      "optimization": "kept_original_byte_for_byte",
+      "dimensions": "240x236",
+      "format": "WEBP",
+      "alpha": true
+    },
+    {
+      "originalPath": "source-archive/originals/gift-yellow.webp",
+      "activePath": "src/assets/gift-yellow.webp",
+      "bytes": 17944,
+      "sha256": "5c26297b747020481d99cc2ac820261c12e28c40d0d6f004b8bcb34bb2ae2853",
+      "stage": "details",
+      "role": "Details yellow gift box modal trigger",
+      "optimization": "kept_original_byte_for_byte",
+      "dimensions": "340x337",
+      "format": "WEBP",
+      "alpha": true
+    },
+    {
+      "originalPath": "source-archive/originals/lily.webp",
+      "activePath": "src/assets/lily.webp",
+      "bytes": 24552,
+      "sha256": "ceb15fb73ca2eccaf32c971d233808a14a06af9c190f2a76cc6b2ed3c3d6aaa1",
+      "stage": "hero",
+      "role": "Hero lily flower cutout",
+      "optimization": "kept_original_byte_for_byte",
+      "dimensions": "320x310",
+      "format": "WEBP",
+      "alpha": true
+    },
+    {
+      "originalPath": "source-archive/originals/mem-disco.webp",
+      "activePath": "src/assets/mem-disco.webp",
+      "bytes": 14980,
+      "sha256": "67c0b28dd560ea38dac7d83b1415778d48c4aa12d163ec46a1b95b5541417c6b",
+      "stage": "fun",
+      "role": "Fun zone memory polaroid: disco",
+      "optimization": "kept_original_byte_for_byte",
+      "dimensions": "260x240",
+      "format": "WEBP",
+      "alpha": false
+    },
+    {
+      "originalPath": "source-archive/originals/mem-friends.webp",
+      "activePath": "src/assets/mem-friends.webp",
+      "bytes": 6958,
+      "sha256": "85510c009fac8db9910add1bd5695532c4848c10112e926483af26a61665a1fd",
+      "stage": "fun",
+      "role": "Fun zone memory polaroid: friends",
+      "optimization": "kept_original_byte_for_byte",
+      "dimensions": "260x240",
+      "format": "WEBP",
+      "alpha": false
+    },
+    {
+      "originalPath": "source-archive/originals/mem-palm.webp",
+      "activePath": "src/assets/mem-palm.webp",
+      "bytes": 12868,
+      "sha256": "071ff08cb04865a94a6ada1664a3e7a98d23116bd193784a8a659377a44f4b1c",
+      "stage": "fun",
+      "role": "Fun zone memory polaroid: palm",
+      "optimization": "kept_original_byte_for_byte",
+      "dimensions": "260x240",
+      "format": "WEBP",
+      "alpha": false
+    },
+    {
+      "originalPath": "source-archive/originals/party-song.mp3",
+      "activePath": "src/assets/party-song.mp3",
+      "bytes": 1627245,
+      "sha256": "3bd8785b9b9279de4a8491b452374f427f4fd9487213d0ccbb59df2f0e60f839",
+      "stage": "audio",
+      "role": "Party playlist track 1 (lazy-loaded on Open the Party / Play)",
+      "optimization": "kept_original_byte_for_byte",
+      "format": "MP3"
+    },
+    {
+      "originalPath": "source-archive/originals/portrait.webp",
+      "activePath": "src/assets/portrait.webp",
+      "bytes": 60250,
+      "sha256": "f6c3041105e862af53e05e6f73bddbf8c612ff98c7b889e31cbe4d5a00e56eef",
+      "stage": "hero",
+      "role": "Hero main portrait (behind Intro cover)",
+      "optimization": "kept_original_byte_for_byte",
+      "dimensions": "393x760",
+      "format": "WEBP",
+      "alpha": true
+    }
+  ]
+}

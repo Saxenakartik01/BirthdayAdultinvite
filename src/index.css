@@ -1,0 +1,277 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  margin: 0;
+  background: #fbf4ed;
+  color: #2b0a2e;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+
+/* warm cream paper (GPU-friendly gradients, no expensive SVG turbulence filters) */
+.paper {
+  background-color: #fbf4ed;
+  background-image:
+    radial-gradient(circle at 18% 22%, rgba(255, 255, 255, 0.45) 0%, transparent 45%),
+    radial-gradient(circle at 82% 76%, rgba(225, 198, 178, 0.16) 0%, transparent 50%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.22) 0%, rgba(235, 212, 196, 0.14) 100%);
+}
+
+.paper-pink {
+  background-color: #ffe4ee;
+}
+
+/* ---------- motion ---------- */
+.btn-pop {
+  transition:
+    translate 0.18s ease,
+    scale 0.18s ease,
+    opacity 0.2s,
+    outline-color 0.2s;
+}
+.btn-pop:hover {
+  translate: 0 -1.5px;
+  scale: 1.03;
+}
+.btn-pop:active {
+  translate: 0 1px;
+  scale: 0.97;
+}
+
+.gift-hover {
+  transform-origin: 50% 90%;
+}
+.gift-hover:hover {
+  animation: wiggle 0.6s ease-in-out infinite;
+}
+
+.polaroid {
+  transition:
+    scale 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.polaroid:hover {
+  scale: 1.1;
+  z-index: 5;
+}
+
+.spin-slow {
+  transform-origin: 60px 60px;
+  animation: spin 22s linear infinite;
+}
+.sway {
+  transform-origin: 50% 0;
+  animation: sway 4.5s ease-in-out infinite;
+}
+.candle-flicker {
+  animation: candle-flicker 1.1s ease-in-out infinite alternate;
+}
+.smoke-rise {
+  animation: smoke-rise 1.4s ease-out forwards;
+}
+.puff-whoosh {
+  animation: puff-whoosh 0.55s ease-out forwards;
+}
+.camera-flash {
+  animation: camera-flash 0.36s ease-out forwards;
+}
+.float-slow {
+  animation: float 4.2s ease-in-out infinite;
+}
+.float-slower {
+  animation: float 5.3s ease-in-out -2s infinite;
+}
+.nudge {
+  animation: nudge 1.5s ease-in-out infinite;
+}
+.tap {
+  animation: tap 1.6s ease-in-out infinite;
+}
+.bounce {
+  animation: bounce 1.4s ease-in-out infinite;
+}
+.pop-in {
+  animation: pop 0.35s cubic-bezier(0.2, 1.5, 0.4, 1) both;
+}
+.fade-in {
+  animation: fade 0.25s ease both;
+}
+.slide-in {
+  animation: slide 0.38s cubic-bezier(0.2, 0.9, 0.3, 1.1) both;
+}
+.menu-drop {
+  animation: drop 0.22s ease both;
+}
+.shake {
+  animation: shake 0.4s ease;
+}
+
+.vinyl {
+  background:
+    conic-gradient(from 20deg, transparent 0 8%, rgba(255, 255, 255, 0.2) 13%, transparent 20% 55%, rgba(255, 255, 255, 0.16) 63%, transparent 71%),
+    repeating-radial-gradient(circle at center, #17101a 0 1.6px, #2e2331 2.2px 2.6px);
+  box-shadow: 0 2px 6px rgba(30, 5, 40, 0.4);
+  animation: spin 3s linear infinite;
+  animation-play-state: paused;
+}
+.vinyl-on {
+  animation-play-state: running;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(-3.5deg);
+  }
+  50% {
+    transform: rotate(3.5deg);
+  }
+}
+@keyframes candle-flicker {
+  0% {
+    transform: translate(-50%, -50%) scale(0.92) rotate(-3deg);
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.12) rotate(3deg);
+    opacity: 1;
+  }
+}
+@keyframes smoke-rise {
+  0% {
+    transform: translate(-50%, 0) scale(0.5);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: translate(calc(-50% + 6px), -26px) scale(1.45);
+    opacity: 0;
+  }
+}
+@keyframes puff-whoosh {
+  0% {
+    transform: translateX(-12px) scale(0.7);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateX(18px) scale(1.15);
+    opacity: 0;
+  }
+}
+@keyframes camera-flash {
+  0% {
+    transform: translate(-50%, -50%) scale(0.35);
+    opacity: 0.95;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.8);
+    opacity: 0;
+  }
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+@keyframes wiggle {
+  0%,
+  100% {
+    rotate: 0deg;
+  }
+  25% {
+    rotate: -6deg;
+  }
+  75% {
+    rotate: 6deg;
+  }
+}
+@keyframes nudge {
+  0%,
+  100% {
+    translate: 0 -1px;
+  }
+  50% {
+    translate: 0 3px;
+  }
+}
+@keyframes tap {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: -5px -5px;
+  }
+}
+@keyframes bounce {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -7px;
+  }
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    scale: 0.7;
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes slide {
+  from {
+    opacity: 0;
+    translate: 26px 0;
+    scale: 0.97;
+  }
+}
+@keyframes drop {
+  from {
+    opacity: 0;
+    translate: 0 -10px;
+  }
+}
+@keyframes shake {
+  25% {
+    translate: -5px 0;
+  }
+  75% {
+    translate: 5px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
